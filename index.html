@@ -429,7 +429,7 @@ body.theme-dark .site-footer { border-color: rgba(255,255,255,.16); }
 .countdown-units b { font-size: clamp(19px,2.8vw,27px); }
 .countdown-units small { font-size: 8px; }
 .tickets, .location, .plans { padding-top: 54px; }
-.payment-panel { width: min(100%, 720px); margin: 0 auto; padding: clamp(24px,4vw,38px); }
+.payment-panel { width: min(100%, 720px); margin: 0 auto 24px; padding: clamp(24px,4vw,38px); }
 .payment-panel h3 { font-size: clamp(24px,3.4vw,36px); }
 .activity-line { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 34px; margin: 17px 0 30px; padding: 0; border: 0; }
 .activity-item { display: grid; grid-template-columns: 66px minmax(0,1fr); min-height: 100px; align-items: center; gap: 16px; border-bottom: 1px solid rgba(255,255,255,.14); }
@@ -479,16 +479,16 @@ body.theme-dark .site-footer { border-color: rgba(255,255,255,.16); }
       <a class="brand" href="#inicio" aria-label="CESCA 027, inicio">CESCA<span>027</span></a>
       <nav class="main-nav" aria-label="Navegación principal">
         <a href="#fecha">La fecha</a>
-        <a href="#pago">Pago</a>
         <a href="#entradas">Entradas</a>
+        <a href="#pago">Pago</a>
         <a href="#planes">Qué vas a vivir</a>
       </nav>
       <details class="mobile-nav">
         <summary aria-label="Abrir navegación"><span></span><span></span></summary>
         <div class="mobile-nav__menu liquid-surface">
           <a href="#fecha">La fecha <span>01</span></a>
-          <a href="#pago">Pago <span>02</span></a>
-          <a href="#entradas">Entradas <span>03</span></a>
+          <a href="#entradas">Entradas <span>02</span></a>
+          <a href="#pago">Pago <span>03</span></a>
           <a href="#planes">Qué vas a vivir <span>04</span></a>
         </div>
       </details>
@@ -536,19 +536,19 @@ body.theme-dark .site-footer { border-color: rgba(255,255,255,.16); }
           </div>
       </section>
 
-      <section class="location section-wrap" id="pago">
-        <div class="payment-panel liquid-surface reveal scroll-zoom" data-scroll-zoom>
-          <p class="eyebrow">PAGO</p>
-          <h3>Transferencia<br />o en puerta.</h3>
-          <div class="payment-panel__alias"><div class="payment-panel__alias-meta"><span>ALIAS ATLAS</span><small>Titular · Laura Ferreira</small></div><b>0982440910</b><button type="button" data-copy-alias="0982440910">Copiar</button></div>
-        </div>
-      </section>
+      
 
       <section class="tickets section-wrap" id="entradas">
         <div class="section-heading section-heading--center reveal">
           <p class="eyebrow">02 <span class="eyebrow__separator">/</span> ENTRADAS ANTICIPADAS</p>
           <h2>Elegí tu plan.</h2>
           <p class="section-copy">Pagá por transferencia o en puerta.</p>
+        </div>
+
+        <div class="payment-panel liquid-surface reveal scroll-zoom" data-scroll-zoom id="pago">
+          <p class="eyebrow">PAGO</p>
+          <h3>Transferencia<br />o en puerta.</h3>
+          <div class="payment-panel__alias"><div class="payment-panel__alias-meta"><span>ALIAS ATLAS</span><small>Titular · Laura Ferreira</small></div><b>0982440910</b><button type="button" data-copy-alias="0982440910">Copiar</button></div>
         </div>
 
         <div class="ticket-list liquid-surface reveal scroll-zoom" data-scroll-zoom>
