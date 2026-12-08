@@ -450,6 +450,12 @@ body.theme-dark .site-footer { border-color: rgba(255,255,255,.16); }
   .activity-item:last-child { border-bottom: 0; }
 }
 
+
+.event-panel__venue { display: flex; align-items: baseline; gap: 16px; margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.14); }
+.event-panel__venue span { color: var(--secondary); font-family: var(--font-mono); font-size: 9px; letter-spacing: .08em; }
+.event-panel__venue strong { color: var(--ink); font-size: 15px; font-weight: 540; }
+@media (max-width: 640px) { .event-panel__venue { align-items: flex-start; flex-direction: column; gap: 6px; } }
+
 </style>
 
 
@@ -514,7 +520,8 @@ body.theme-dark .site-footer { border-color: rgba(255,255,255,.16); }
             <span data-countdown-message>FALTAN</span>
             <span class="countdown-units" data-countdown-units><b data-days>00</b><small>DÍAS</small><i>:</i><b data-hours>00</b><small>H</small><i>:</i><b data-minutes>00</b><small>MIN</small></span>
           </div>
-        </div>
+        <div class="event-panel__venue"><span>UBICACIÓN</span><strong>Salón de eventos Victorino</strong></div>
+          </div>
       </section>
 
       <section class="tickets section-wrap" id="entradas">
@@ -576,7 +583,7 @@ body.theme-dark .site-footer { border-color: rgba(255,255,255,.16); }
           <strong>Traé tu traje de baño.</strong>
           <span class="swim-callout__aside">Nos vemos en la pileta.</span>
         </div>
-        <footer class="site-footer"><a class="brand" href="#inicio">CESCA<span>027</span></a><span>POOL PARTY · 15 DIC, ola ola pasa pasa.</span><a href="#inicio">Volver arriba ↑</a></footer>
+        <footer class="site-footer"><a class="brand" href="#inicio">CESCA<span>027</span></a><span>POOL PARTY · 15 DIC</span><a href="#inicio">Volver arriba ↑</a></footer>
       </section>
     </main>
     <!-- liquidGL v3.0.0, MIT: https://github.com/naughtyduk/liquidGL -->
